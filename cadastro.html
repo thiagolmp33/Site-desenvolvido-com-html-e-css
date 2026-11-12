@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devschool - Cadastro</title>
+    <link rel="stylesheet" href="cadastro.css">
+</head>
+<body>
+
+    <header>
+        <h1>Devschool</h1>
+        <p>Área de Cadastro</p>
+    </header>
+
+    <div class="divMãe">
+        <main>
+            <div class="div1">
+                <h1 class="textblock1">Devschool</h1>
+                <h2 class="textblock2">Sua jornada começa aqui</h2>
+                <p class="textblock3">A tua jornada para o sucesso começa aqui. Acompanha o teu progresso escolar, acede às aulas e materiais de estudo e alcança os teus objetivos em qualquer lugar.</p>
+
+                <div class="bloquinho">
+                    O que você ganha ao realizar o cadastro?
+                </div>
+            </div>
+
+            <section class="login">
+                <h2>Cadastre-se</h2>
+                <p class="descricao">Digite seus dados para cadastrar a sua conta.</p>
+                <form action="">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" name="nome" id="nome" placeholder="Digite seu nome completo" required>    
+
+                    <label for="email">Email</label>
+                    <input type="email" name="email" id="email" placeholder="Digite seu email" required>
+
+                    <label for="senha">Senha</label>
+                    <input type="password" name="senha" id="senha" placeholder="Crie sua senha" required>
+
+                    <!-- ID alterado para evitar duplicidade -->
+                    <label for="confirma-senha">Confirme a sua senha</label>
+                    <input type="password" name="confirma-senha" id="confirma-senha" placeholder="Repita sua senha" required>
+
+                    <button type="submit">Cadastrar</button>
+                </form>
+                <p class="naopossui">Ja possui uma conta?
+                    <a href="login.html">Login</a>
+                </p>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Devschool Thiago.L - Todos os direitos reservados</p>
+    </footer>
+
+</body>
+</html>

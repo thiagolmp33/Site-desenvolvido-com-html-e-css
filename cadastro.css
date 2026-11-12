@@ -1,0 +1,172 @@
+body {
+    background-color: #e9e9e9;
+    margin: 0;
+    color: rgb(0, 0, 0);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+header {
+    background-color: #53f0b4;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: blue;
+    margin: 0%;
+}
+
+header p {
+    color: blue;
+    margin-top: 5px;
+}
+
+main {
+    width: 800px;
+    margin: 60px auto;
+    display: flex;
+    align-items: stretch;
+
+    border: 2px solid #d6cde2;
+    border-radius: 12px;
+    overflow:hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    margin-left: 350px;
+
+}
+
+.login {
+    background-color: white;
+    padding: 30px;
+
+}
+
+.login input {
+    border-radius: 5px;
+    border-color: rgb(207, 207, 207);
+    font-size: 15px;
+    block-size: 20px;
+    margin-bottom: 3px;
+}
+
+.login h2 {
+    text-align: center;
+    color: rgb(0, 60, 255);
+}
+
+.descricao {
+    color: gray;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+label {
+    display: block;
+    margin-top: 2px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input {
+    padding: 20px;
+    width: 338px;
+    border: 1px solid #cccccc;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    border-radius: 5px;
+    border-color: gray;
+    margin-top: 25px;
+    padding: 12px;
+    border: none;
+    color: rgb(251, 251, 255);
+    background-color: rgb(7, 119, 119);
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(5, 94, 94);
+    transition: background-color 0.3s ease-in-out;
+}
+
+.naopossui {
+    text-align: center;
+    font-size: 13px;
+}
+
+.naopossui a {
+    color: rgb(41, 14, 190);
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    font-size: 14px;
+    color: #777777;
+    padding: 15px
+}
+
+.login,
+.login1 {
+    background-color: #fcfcfc;
+    padding: 30px;
+    animation: surgirCard 0.4s ease-out forwards;
+    flex: 1;
+
+}
+
+@keyframes surgirCard {
+    from {
+        opacity: 0;
+        transform: translateY(25px)
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.div1 {
+    background-color: rgb(12, 1, 29);
+    width: 400px;
+    height: 590px;
+    flex-shrink: 0;
+    color: #53f0b4;
+
+
+}
+
+.textblock1 {
+    color: rgb(9, 100, 100);
+    text-align: center;
+    font-weight: bold;
+
+}
+
+.textblock2 {
+    color: rgb(207, 207, 233);
+    text-align: center;
+    font-size: 26px;
+}
+
+.textblock3 {
+    color: rgb(207, 207, 233);
+    font-weight: bold;
+    margin-left: 5px;
+    padding: 5px;
+}
+.bloquinho{
+    border-radius: 10px;
+    margin-left: 10px;
+    border: 1px solid;
+    margin-top: 5px;
+    padding: 50px;
+    margin-right: 10px;
+    
+}
+.divMãe{
+}

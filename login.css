@@ -1,0 +1,109 @@
+body{
+    background-color: #e9e9e9;
+    margin: 0;
+    color: rgb(0, 0, 0);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+    header{
+        background-color: #53f0b4;
+        padding: 30px;
+        text-align: center;
+}
+    header h1{
+        color: blue;
+        margin: 0%;
+}
+
+    header p{
+        color: blue;
+        margin-top: 5px;
+}
+main{
+    width: 400px;
+    margin: 60px auto;
+    display: flex;
+
+}
+.login{
+    background-color: white;
+    padding: 30px;
+    border: 1px solid #dddddd;
+    border-radius: 15px;
+}
+.login input{
+    border-radius: 5px;
+    border-color: rgb(207, 207, 207);
+    font-size: 15px;
+    block-size: 20px;
+    margin-bottom: 3px;
+}
+.login h2{
+    text-align: center;
+    color: rgb(0, 60, 255);
+}
+.descricao{
+    color: gray;
+    text-align: center;
+    margin-bottom: 30px;
+}
+label{
+    display: block;
+    margin-top: 2px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+input{
+    padding: 20px;
+    width: 338px;
+    border: 1px solid #cccccc;
+    box-sizing: border-box;
+}
+button{
+    width: 100%;
+    border-radius: 5px;
+    border-color: gray;
+    margin-top: 25px;
+    padding: 12px;
+    border: none;
+    color: rgb(251, 251, 255);
+    background-color: rgb(7, 119, 119);
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(5, 94, 94);
+    transition: background-color 0.3s ease-in-out;
+}
+.naopossui{
+    text-align: center;
+    font-size: 13px;
+}
+.naopossui a {
+    color: rgb(41, 14, 190);
+    text-decoration: none;
+}
+footer{
+    text-align: center;
+    font-size: 14px;
+    color: #777777;
+    padding: 15px
+}
+.login, .login1{
+background-color: #fcfcfc;
+padding: 30px;
+
+border-radius: 10px;
+animation: surgirCard 0.4s ease-out forwards;
+}
+
+@keyframes surgirCard {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
